@@ -1386,5 +1386,3 @@ binds {
     XF86ScreenSaver allow-when-locked=true cooldown-ms=500 hotkey-overlay-title="Lock the Screen: lockscreen" {spawn-sh "hyprlock -c $HOME/.config/niri/hyprlock.conf"; }
 
 }
-
-}
